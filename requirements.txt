@@ -1,0 +1,7 @@
+langchain 
+deepagents 
+tavily-python 
+python-dotenv
+langchain-groq
+langchain-openai
+streamlit

@@ -4,4 +4,10 @@ tavily-python
 python-dotenv
 langchain-groq
 langchain-openai
+openai
+PyPDF2
+faiss-cpu
+tiktoken
 streamlit
+langchain-text-splitters
+langchain-community
